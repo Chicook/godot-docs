@@ -1,6 +1,5 @@
 *.csv
 !redirects.csv
-.env
 
 _build/
 env/
@@ -9,7 +8,6 @@ __pycache__
 *~
 .directory
 .vs/
-.vscode/
 *.mo
 
 # Vim temp files
@@ -50,3 +48,5 @@ godot-docs-venv/
 
 # Jetbrains IDE files
 /.idea/
+config.bat
+node_modules

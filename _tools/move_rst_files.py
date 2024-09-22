@@ -1,3 +1,4 @@
+import utils.session
 import re
 from argparse import ArgumentParser
 from os.path import isfile, isdir, join, realpath, split, dirname, relpath
